@@ -1,5 +1,5 @@
 import { Routes, Route } from "react-router-dom";
-import { BarChart3, ClipboardList, FileText, GraduationCap, Library, Settings, UserCog, Users } from "lucide-react";
+import { BarChart3, ClipboardList, FileText, GraduationCap, Library, Settings, Users } from "lucide-react";
 
 import MainLayout from "../layouts/MainLayout.jsx";
 import AuthLayout from "../layouts/AuthLayout.jsx";
@@ -57,6 +57,7 @@ import AdminClasses from "../pages/admin/AdminClasses.jsx";
 import AdminAuditLogs from "../pages/admin/AdminAuditLogs.jsx";
 import AdminSubscriptions from "../pages/admin/AdminSubscriptions.jsx";
 import AdminInviteTeachers from "../pages/admin/AdminInviteTeachers.jsx";
+import AdminStudents from "../pages/admin/AdminStudents.jsx";
 import AcceptInvitationPage from "../pages/AcceptInvitationPage.jsx";
 
 const AppRoutes = () => {
@@ -163,10 +164,7 @@ const AppRoutes = () => {
           <Route path="audit-logs" element={<AdminAuditLogs />} />
           <Route path="subscriptions" element={<AdminSubscriptions />} />
           <Route path="invite-teachers" element={<AdminInviteTeachers />} />
-          <Route
-            path="students"
-            element={<PlaceholderPage title="Students" description="Manage student accounts." icon={UserCog} />}
-          />
+          <Route path="students" element={<AdminStudents />} />
           <Route
             path="analytics"
             element={<PlaceholderPage title="Analytics" description="Platform-wide usage and performance data." icon={BarChart3} />}
